@@ -279,7 +279,7 @@ Key areas of strength:
 - **SQL (Advanced)**
   - 🔗 https://www.hackerrank.com/certificates/iframe/af44bbac93d2
 - **REST API (Intermediate)**
-  - 🔗 https://www.hackerrank.com/certificates/iframe/4b69f0d664a2
+  - 🔗 https://www.hackerrank.com/certificates/iframe/1af8c96db8fc
 - **REST API (Basic)**
   - 🔗 https://www.hackerrank.com/certificates/iframe/18f998dc9d56
 
