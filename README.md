@@ -1,54 +1,49 @@
-<!-- ===================== HEADER ===================== -->
+<!-- ===================== ANIMATED HEADER ===================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&height=140&color=gradient&text=Prasanta%20Kumar%20Sahoo&fontSize=36&fontAlignY=55&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=12&text=Prasanta%20Kumar%20Sahoo&fontSize=42&fontAlignY=38&desc=Backend-Focused%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn"/>
 </p>
 
-<h3 align="center">
-  Backend-Focused Full Stack Developer &nbsp;|&nbsp; Node.js • Express.js • MongoDB
-</h3>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Bengaluru,%20India-Location-0A66C2?style=flat&logo=googlemaps&logoColor=white"/>
-  <img src="https://img.shields.io/badge/prasantasahoo.dev@gmail.com-Email-EA4335?style=flat&logo=gmail&logoColor=white"/>
-  <a href="https://linkedin.com/in/prasant-0n">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Node.js+%2B+Express.js+%2B+MongoDB;Multi-Tenant+SaaS+Architecture;JWT+Auth+%7C+RBAC+%7C+Event-Driven+Systems;35%25+Latency+Reduction+%7C+5%2C000%2B+Concurrent+Users" />
   </a>
 </p>
 
 <p align="center">
-  <em>Building multi-tenant, high-throughput backend systems — and load-testing them until the numbers prove it.</em>
+  <img src="https://img.shields.io/badge/Bengaluru,%20India-Location-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+  <img src="https://img.shields.io/badge/prasantasahoo.dev@gmail.com-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <a href="https://linkedin.com/in/prasant-0n">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=prasant-0n&label=Profile%20Views&color=2E9EF7&style=flat" alt="profile views"/>
+  <img src="https://img.shields.io/github/followers/prasant-0n?label=Followers&style=flat&color=2E9EF7"/>
 </p>
 
 ---
 
 ## 👋 About Me
 
-Backend Developer specializing in **scalable, secure REST APIs** built with **Node.js, Express.js, and MongoDB**. I design and build multi-tenant systems, role-based access workflows, and event-driven architectures — then validate them with real load testing rather than assuming they'll hold up.
+Backend Developer specializing in **scalable, secure REST APIs** built with **Node.js, Express.js, and MongoDB**. I design multi-tenant systems, role-based access workflows, and event-driven architectures — then validate them with real load testing rather than assuming they'll hold up.
 
-**What I focus on:**
-- Backend architecture, API design, and clean separation of concerns (controller/service/data layers)
-- Authentication & authorization systems — JWT (access/refresh), RBAC, secure session handling
-- Database schema design, indexing, and query optimization (MongoDB, PostgreSQL)
-- Performance engineering — caching, rate limiting, and load testing under real concurrency
-
-**Proof, not adjectives:**
-- Reduced API latency ~35% (280ms → 170ms) through indexing and aggregation pipeline optimization
-- Load-tested systems to sustain 800–1,000 req/sec with 5,000+ concurrent virtual users (k6)
-- Cut main request latency 40% by offloading work to an async job queue (BullMQ + Redis)
-- Achieved sub-200ms p99 API response times on a production-style serverless deployment
-
-🎯 Currently open to **Backend Developer / Software Engineer (Node.js)** roles on product-focused engineering teams.
-
----
-
-## 📄 Resume
-
-<p>
-  <img src="https://img.shields.io/badge/Resume-View%20PDF-0A66C2?style=flat&logo=googledrive&logoColor=white"/>
-</p>
-
-*(Link your hosted resume PDF here — Google Drive, or a raw GitHub link to a PDF in this repo.)*
+```javascript
+const prasanta = {
+  role: "Backend-Focused Full Stack Developer",
+  stack: ["Node.js", "Express.js", "MongoDB", "PostgreSQL", "Redis", "TypeScript"],
+  focus: ["System Design", "Multi-Tenancy", "API Performance", "Auth & Security"],
+  currentlyLearning: ["Distributed Systems", "Advanced OpenTelemetry"],
+  provenResults: {
+    apiLatencyReduction: "35%",
+    loadTestedUsers: "5,000+",
+    p99ResponseTime: "sub-200ms",
+    backgroundJobLatencyCut: "40%"
+  },
+  lookingFor: "Backend / Full-Stack roles on product-focused engineering teams"
+};
+```
 
 ---
 
@@ -56,37 +51,75 @@ Backend Developer specializing in **scalable, secure REST APIs** built with **No
   <img src="https://capsule-render.vercel.app/api?type=rect&height=35&animation=fadeIn&color=gradient"/>
 </p>
 
-## 🧩 Technical Skills
+## 🧩 Tech Stack
 
-### Languages
-`JavaScript (ES6+)` `TypeScript` `Java (Core)` `Python` `Shell Script`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,java,python,nodejs,express,mongodb,postgres,mysql,redis,docker,nginx,aws,git,githubactions,linux,react,nextjs,tailwind,postman,jest&theme=dark&perline=10"/>
+</p>
 
-### Backend
-`Node.js` `Express.js` `REST API Design` `JWT Authentication` `Refresh Tokens` `RBAC` `MVC / Layered Architecture`
+<table align="center">
+<tr>
+<td valign="top" width="33%">
 
-### Databases
-`MongoDB (Schema Design, Indexing, Aggregation Pipelines, Query Optimization)` `PostgreSQL` `MySQL`
+**🏗️ Backend & Architecture**
+- Node.js, Express.js
+- REST API Design, MVC
+- JWT, Refresh Tokens, RBAC
+- Multi-Tenancy, Event-Driven Design
+- Saga Pattern, Optimistic Locking
 
-### Security
-`JWT (Access & Refresh Tokens)` `RBAC` `bcrypt` `Input Validation` `Secure Session Management`
+</td>
+<td valign="top" width="33%">
 
-### System Design
-`Multi-Tenancy` `Event-Driven Architecture` `API Scalability` `Rate Limiting` `Caching` `Saga Pattern` `Optimistic Locking`
+**🗄️ Data & Performance**
+- MongoDB (Indexing, Aggregation)
+- PostgreSQL, MySQL
+- Redis Caching, BullMQ
+- Query Tuning
+- k6 Load Testing
 
-### Caching & Performance
-`Redis` `BullMQ` `Query Tuning` `High-Throughput API Design`
+</td>
+<td valign="top" width="33%">
 
-### DevOps & Tools
-`Docker` `Nginx` `GitHub Actions (CI/CD)` `Linux` `Postman` `k6 (Load Testing)` `PM2`
+**🚢 DevOps & Quality**
+- Docker, Nginx
+- GitHub Actions (CI/CD)
+- Winston/Pino, OpenTelemetry
+- Jest, Supertest, Swagger
+- Linux, PM2
 
-### Observability
-`Structured Logging (Winston, Pino)` `Distributed Tracing (OpenTelemetry)` `API Monitoring`
+</td>
+</tr>
+</table>
 
-### Testing & Docs
-`Jest` `Supertest` `Swagger / OpenAPI`
+---
 
-### Frontend (Supporting)
-`React.js` `Next.js` `Redux` `Tailwind CSS`
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=35&animation=fadeIn&color=gradient"/>
+</p>
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prasant-0n&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasant-0n&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prasant-0n&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prasant-0n&theme=tokyo-night&hide_border=true"/>
+</p>
+
+<details>
+<summary>🏆 GitHub Trophies</summary>
+<br>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=prasant-0n&theme=tokyonight&no-frame=true&row=1&column=6"/>
+</p>
+</details>
 
 ---
 
@@ -96,49 +129,69 @@ Backend Developer specializing in **scalable, secure REST APIs** built with **No
 
 ## 📌 Featured Projects
 
-### 🔹 Multi-Tenant SaaS Platform (Backend-Centric)
-**Tech:** Node.js, Express.js, MongoDB, Redis, Docker, Nginx, AWS EC2
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Architected a multi-tenant backend with strict tenant-level data isolation and JWT-based RBAC for fine-grained access control
-- Optimized MongoDB queries using compound indexing and aggregation pipelines — **reduced API latency from ~280ms to ~170ms (~35% improvement)**
-- Integrated Redis caching for high-frequency endpoints, applied rate limiting, and added structured logging (Winston)
-- Load tested with k6 using **5,000+ virtual users**, sustaining **800–1,000 requests/sec** under peak load
+### 🔹 Multi-Tenant SaaS Platform
+**Node.js · Express · MongoDB · Redis · Docker**
 
-🔗 *[Repository link here]*
+Multi-tenant backend with strict tenant isolation and JWT-based RBAC.
 
----
+- ⚡ **~35% latency reduction** (280ms → 170ms) via compound indexing + aggregation pipelines
+- 🚀 Load tested with k6: **5,000+ virtual users**, 800–1,000 req/sec sustained
+- 🔒 Redis caching, rate limiting, structured logging
 
-### 🔹 Mercurion Commerce — Backend Architecture System
-**Tech:** Node.js, Express, TypeScript, PostgreSQL, Redis, MongoDB, Prisma, OpenTelemetry, Docker
+🔗 *[Repo link here]*
 
-- Architected a production-grade e-commerce backend using modular monolith and hexagonal architecture, separating domain, application, and infrastructure layers
-- Built an idempotent API layer (PostgreSQL) to prevent duplicate request side effects; implemented JWT auth with refresh-token rotation/revocation and RBAC
-- Designed a high-concurrency inventory reservation model using optimistic locking; orchestrated checkout via the saga pattern with webhook-driven state transitions
-- Modeled a multi-database architecture (PostgreSQL, MongoDB, Redis, RabbitMQ) with distributed tracing via OpenTelemetry
+</td>
+<td width="50%" valign="top">
 
-🔗 *[Repository link here]*
+### 🔹 Mercurion Commerce
+**Node.js · TypeScript · PostgreSQL · Prisma · OTel**
 
----
+Production-grade e-commerce backend, hexagonal architecture.
 
-### 🔹 WorkForce — Multi-Tenant Workforce Management SaaS
-**Tech:** Next.js, React, TypeScript, PostgreSQL (Neon), JWT, Zod, Tailwind CSS, Vercel
+- 🧩 Idempotent API layer preventing duplicate side effects
+- 🔐 JWT with refresh-token rotation/revocation + RBAC
+- 📦 Saga-pattern checkout, optimistic-locking inventory
+- 🔍 Multi-DB (Postgres/Mongo/Redis/RabbitMQ) + distributed tracing
 
-- Built a production-grade multi-tenant SaaS platform for workforce scheduling and leave management with complete tenant-level data isolation and RBAC (Admin, Manager, Employee)
-- Developed end-to-end leave management with approval workflows and automated status transitions; engineered a smart scheduling module with shift-conflict detection
-- Architected REST APIs via Next.js API routes with Zod validation, achieving **sub-200ms API response time (p99)** through indexed queries and serverless architecture
-- Integrated JWT (access/refresh) authentication with bcrypt password storage; deployed on Vercel with CI/CD
+🔗 *[Repo link here]*
 
-🔗 **Live:** [workforce-management-saas.vercel.app](https://workforce-management-saas.vercel.app/) &nbsp;|&nbsp; **GitHub:** [prasant-0n/workforce-management-saas](https://github.com/prasant-0n/workforce-management-saas)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
----
+### 🔹 WorkForce — Workforce Management SaaS
+**Next.js · React · TypeScript · PostgreSQL (Neon)**
 
-### 🔹 Event-Driven Background Processing System
-**Tech:** Node.js, Redis, BullMQ, MongoDB
+Multi-tenant SaaS for scheduling and leave management.
 
-- Designed an asynchronous job-processing system using BullMQ and Redis with exponential-backoff retry logic
-- **Reduced main request latency by 40%** by offloading compute-intensive operations to background workers
+- 👥 Full RBAC (Admin, Manager, Employee), tenant isolation
+- 📅 Shift-conflict detection, automated approval workflows
+- ⚡ **Sub-200ms p99** via indexed queries + serverless architecture
 
-🔗 *[Repository link here]*
+🔗 **[Live Demo](https://workforce-management-saas.vercel.app/)** · **[GitHub](https://github.com/prasant-0n/workforce-management-saas)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🔹 Event-Driven Background Processing
+**Node.js · Redis · BullMQ · MongoDB**
+
+Async job-processing system with retry logic.
+
+- 📉 **40% reduction** in main request latency
+- 🔁 Exponential-backoff retries via BullMQ + Redis
+- 🧵 Compute-heavy work offloaded to background workers
+
+🔗 *[Repo link here]*
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -148,12 +201,12 @@ Backend Developer specializing in **scalable, secure REST APIs** built with **No
 
 ## 🛠️ Additional Practice Projects
 
-*Smaller backend builds used to practice specific patterns — not production systems, but solid reference implementations of core CRUD/auth patterns.*
+*Smaller backend builds for practicing specific patterns — not production systems.*
 
-- **ERP/CRM-style Backend** — Node.js, Express, MongoDB, JWT, RBAC. APIs for users, roles, clients, invoices, and reports with multi-role access control and indexed schemas for reporting.
-- **Social Feed Backend** — Node.js, Express, MongoDB, JWT. User auth, posts/likes/comments APIs, high-write-optimized schemas, feed pagination.
-
-🔗 *[Repository links here]*
+| Project | Stack | Highlights |
+|---|---|---|
+| ERP/CRM-style Backend | Node.js, Express, MongoDB, JWT, RBAC | Multi-role access control, indexed reporting schemas |
+| Social Feed Backend | Node.js, Express, MongoDB, JWT | High-write-optimized schemas, feed pagination |
 
 ---
 
@@ -163,39 +216,39 @@ Backend Developer specializing in **scalable, secure REST APIs** built with **No
 
 ## 🎓 Certifications
 
-| Certification | Issuer |
-|---|---|
-| [REST API (Intermediate)](https://www.hackerrank.com/certificates/iframe/1af8c96db8fc) | HackerRank |
-| [SQL (Advanced)](https://www.hackerrank.com/certificates/iframe/af44bbac93d2) | HackerRank |
-| [JavaScript (Intermediate)](https://www.hackerrank.com/certificates/iframe/a5b9efa93352) | HackerRank |
-| [JavaScript Algorithms & Data Structures](https://freecodecamp.org/certification/fcca6aac593-4c6c-49af-a8d6-37e7fd4c6a06/javascript-algorithms-and-data-structures) | FreeCodeCamp |
-| [JavaScript Essentials 1 & 2](https://www.credly.com/badges/fe2daba9-b247-4ba4-9983-275b18725af3/linked_in_profile) | Cisco Networking Academy |
-| [DevOps Fundamentals](https://intellipaat.com/academy/certificate-link/?Yz0xNjU1JnU9Mjk1MjI0JmV4dD0x) (Git, CI/CD, Docker) | Intellipaat |
+<table>
+<tr><td><b>HackerRank</b></td><td>
+<a href="https://www.hackerrank.com/certificates/iframe/1af8c96db8fc">REST API (Intermediate)</a> ·
+<a href="https://www.hackerrank.com/certificates/iframe/af44bbac93d2">SQL (Advanced)</a> ·
+<a href="https://www.hackerrank.com/certificates/iframe/a5b9efa93352">JavaScript (Intermediate)</a>
+</td></tr>
+<tr><td><b>FreeCodeCamp</b></td><td>
+<a href="https://freecodecamp.org/certification/fcca6aac593-4c6c-49af-a8d6-37e7fd4c6a06/javascript-algorithms-and-data-structures">JavaScript Algorithms & Data Structures</a>
+</td></tr>
+<tr><td><b>Cisco Networking Academy</b></td><td>
+<a href="https://www.credly.com/badges/fe2daba9-b247-4ba4-9983-275b18725af3/linked_in_profile">JavaScript Essentials 1 & 2</a>
+</td></tr>
+<tr><td><b>Intellipaat</b></td><td>
+<a href="https://intellipaat.com/academy/certificate-link/?Yz0xNjU1JnU9Mjk1MjI0JmV4dD0x">DevOps Fundamentals</a> (Git, CI/CD, Docker)
+</td></tr>
+</table>
 
-> Note: HackerRank's "Software Engineer Intern" badge is a skill-assessment certification, not a work internship — listed here as a certification only.
+> Note: HackerRank's "Software Engineer Intern" badge is a skill-assessment certification, not a work internship.
 
 ---
 
 ## 🧠 How I Work
 
-- Ship production-quality backend code, not tutorial-grade demos
-- Validate performance claims with real load testing, not assumptions
-- Prefer clean, modular architecture over clever shortcuts
-- Security and correctness first, optimization second
+> Production-quality code over tutorial-grade demos · Performance claims backed by load tests, not assumptions · Clean, modular architecture over clever shortcuts · Security and correctness first, optimization second
 
 <!-- ===================== FOOTER ===================== -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=50&color=0:0f2027,100:203a43&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12&section=footer"/>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/prasant-0n" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:prasantasahoo.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/prasant-0n">
-    <img src="https://img.shields.io/badge/GitHub-prasant--0n-181717?style=flat&logo=github&logoColor=white"/>
-  </a>
+  <a href="https://linkedin.com/in/prasant-0n"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:prasantasahoo.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://github.com/prasant-0n"><img src="https://img.shields.io/badge/GitHub-prasant--0n-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
