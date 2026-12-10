@@ -54,7 +54,6 @@ Backend developer with **3+ years of experience** designing modular REST APIs, A
 *Synthetic Clean-Room Jewellery ERP & Regulatory Reference Suite*
 
 [![CI](https://github.com/prasant-0n/JewelCore-ERP/actions/workflows/ci.yml/badge.svg)](https://github.com/prasant-0n/JewelCore-ERP/actions/workflows/ci.yml)
-[![DevSecOps](https://github.com/prasant-0n/JewelCore-ERP/actions/workflows/security.yml/badge.svg)](https://github.com/prasant-0n/JewelCore-ERP/actions/workflows/security.yml)
 
 **Stack:** `Express 5` · `TypeScript` · `Next.js 15` · `PostgreSQL 16` · `Redis` · `BullMQ` · `Docker`
 
