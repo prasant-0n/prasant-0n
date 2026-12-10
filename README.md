@@ -1,193 +1,85 @@
-<!-- ===================== ANIMATED HEADER ===================== -->
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=gradient&customColorList=12&text=Prasanta%20Kumar%20Sahoo&fontSize=42&fontAlignY=38&desc=Backend-Focused%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn"/>
-</p>
+# Prasanta Kumar Sahoo
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Node.js+%2B+Express.js+%2B+MongoDB;Multi-Tenant+SaaS+Architecture;JWT+Auth+%7C+RBAC+%7C+Event-Driven+Systems;35%25+Latency+Reduction+%7C+5%2C000%2B+Concurrent+Users" />
+**Node.js Backend Developer** &nbsp;|&nbsp; **TypeScript · NestJS · Express.js · PostgreSQL · Redis**
+
+Bengaluru, India &nbsp;•&nbsp; 3+ Years Experience &nbsp;•&nbsp; 15 Days Notice
+
+<p>
+  <a href="mailto:sahooprasanta.dev@gmail.com">
+    <img src="https://img.shields.io/badge/sahooprasanta.dev%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/prasant-0n">
+    <img src="https://img.shields.io/badge/github.com%2Fprasant--0n-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://dev.to/prasant0n">
+    <img src="https://img.shields.io/badge/dev.to%2Fprasant0n-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" alt="Dev.to"/>
   </a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Bengaluru,%20India-Location-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-  <img src="https://img.shields.io/badge/prasantasahoo.dev@gmail.com-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  <a href="https://linkedin.com/in/prasant-0n">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=prasant-0n&label=Profile%20Views&color=2E9EF7&style=flat" alt="profile views"/>
-  <img src="https://img.shields.io/github/followers/prasant-0n?label=Followers&style=flat&color=2E9EF7"/>
-</p>
+</div>
 
 ---
 
-## 👋 About Me
+## Engineering Focus
 
-Backend Developer specializing in **scalable, secure REST APIs** built with **Node.js, Express.js, and MongoDB**. I design multi-tenant systems, role-based access workflows, and event-driven architectures — then validate them with real load testing rather than assuming they'll hold up.
+Backend developer with **3+ years of experience** designing modular REST APIs, ACID transactional ledgers, and asynchronous queue workers with **Node.js**, **TypeScript**, **NestJS**, **Express.js**, and **PostgreSQL**. Focused on pessimistic concurrency control, multi-tenant authorization boundaries, regulatory compliance workflows, and automated Docker/CI delivery.
 
-```javascript
-const prasanta = {
-  role: "Backend-Focused Full Stack Developer",
-  stack: ["Node.js", "Express.js", "MongoDB", "PostgreSQL", "Redis", "TypeScript"],
-  focus: ["System Design", "Multi-Tenancy", "API Performance", "Auth & Security"],
-  currentlyLearning: ["Distributed Systems", "Advanced OpenTelemetry"],
-  provenResults: {
-    apiLatencyReduction: "35%",
-    loadTestedUsers: "5,000+",
-    p99ResponseTime: "sub-200ms",
-    backgroundJobLatencyCut: "40%"
-  },
-  lookingFor: "Backend / Full-Stack roles on product-focused engineering teams"
-};
-```
+* **Production Attribution:** Proprietary client delivery under **MARAX TECHNOLOGIES** (`Sep 2023 – Present`, Client: **Makkah Jewellers**).
+* **Open-Source Attribution:** Public repositories on this account are clean-room synthetic reference architectures and multi-tenant systems built independently with full automated test suites — zero private client code or data.
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=35&animation=fadeIn&color=gradient"/>
-</p>
+## Production Experience
 
-## 🧩 Tech Stack
+### MARAX TECHNOLOGIES — *Node.js Backend Developer*
+**Bengaluru, Karnataka** &nbsp;|&nbsp; `Sep 2023 – Present` &nbsp;|&nbsp; *Client Engagement: Enterprise Jewellery ERP Platform (Client: Makkah Jewellers)*
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,java,python,nodejs,express,mongodb,postgres,mysql,redis,docker,nginx,aws,git,githubactions,linux,react,nextjs,tailwind,postman,jest&theme=dark&perline=10"/>
-</p>
-
-<table align="center">
-<tr>
-<td valign="top" width="33%">
-
-**🏗️ Backend & Architecture**
-- Node.js, Express.js
-- REST API Design, MVC
-- JWT, Refresh Tokens, RBAC
-- Multi-Tenancy, Event-Driven Design
-- Saga Pattern, Optimistic Locking
-
-</td>
-<td valign="top" width="33%">
-
-**🗄️ Data & Performance**
-- MongoDB (Indexing, Aggregation)
-- PostgreSQL, MySQL
-- Redis Caching, BullMQ
-- Query Tuning
-- k6 Load Testing
-
-</td>
-<td valign="top" width="33%">
-
-**🚢 DevOps & Quality**
-- Docker, Nginx
-- GitHub Actions (CI/CD)
-- Winston/Pino, OpenTelemetry
-- Jest, Supertest, Swagger
-- Linux, PM2
-
-</td>
-</tr>
-</table>
+* Engineered modular NestJS services across 15 retail and inventory domains using TypeScript, TypeORM, and Zod validation pipes.
+* Enforced PostgreSQL `SELECT FOR UPDATE` pessimistic row locks across POS billing and vault stock mutations at **0.001g** weight precision to eliminate concurrent stock conflicts.
+* Built statutory Indian jewellery compliance workflows covering **BIS Hallmarking HUID (IS 1417:2016)**, **NIC GST e-Invoicing**, and **Form ITC-04** metal balance reconciliation.
+* Integrated RS-232 serial balance telemetry and RFID batch scans into **Redis** & **BullMQ** asynchronous workers with exponential backoff retries and Dead-Letter Queue (DLQ) alerting.
+* Implemented policy-based RBAC, JWT sessions, presigned **AWS S3** document storage, and Dockerized backend containers behind **Nginx** reverse proxies via automated CI rolling deployments.
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=35&animation=fadeIn&color=gradient"/>
-</p>
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prasant-0n&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasant-0n&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=prasant-0n&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prasant-0n&theme=tokyo-night&hide_border=true"/>
-</p>
-
-<details>
-<summary>🏆 GitHub Trophies</summary>
-<br>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=prasant-0n&theme=tokyonight&no-frame=true&row=1&column=6"/>
-</p>
-</details>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=35&animation=fadeIn&color=gradient"/>
-</p>
-
-## 📌 Featured Projects
+## Featured Open-Source Repositories
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔹 Multi-Tenant SaaS Platform
-**Node.js · Express · MongoDB · Redis · Docker**
+### [JewelCore ERP](https://github.com/prasant-0n/JewelCore-ERP)
+*Synthetic Clean-Room Jewellery ERP & Regulatory Reference Suite*
 
-Multi-tenant backend with strict tenant isolation and JWT-based RBAC.
+[![CI](https://github.com/prasant-0n/JewelCore-ERP/actions/workflows/ci.yml/badge.svg)](https://github.com/prasant-0n/JewelCore-ERP/actions/workflows/ci.yml)
+[![DevSecOps](https://github.com/prasant-0n/JewelCore-ERP/actions/workflows/security.yml/badge.svg)](https://github.com/prasant-0n/JewelCore-ERP/actions/workflows/security.yml)
 
-- ⚡ **~35% latency reduction** (280ms → 170ms) via compound indexing + aggregation pipelines
-- 🚀 Load tested with k6: **5,000+ virtual users**, 800–1,000 req/sec sustained
-- 🔒 Redis caching, rate limiting, structured logging
+**Stack:** `Express 5` · `TypeScript` · `Next.js 15` · `PostgreSQL 16` · `Redis` · `BullMQ` · `Docker`
 
-🔗 *[Repo link here]*
+* Designed a clean-room reference backend spanning **43 PostgreSQL tables** with hash-chained audit trails and dual-custody vault approval gates.
+* Exposed **96 OpenAPI REST endpoints** secured by **Argon2id** credentials, **WebCrypto ECDSA** hardware binding, and RBAC/PBAC authorization guards.
+* Verified correctness across **888/888 Vitest specs** (`125` suites), **154/154 Playwright E2E specs** (`33` suites), and concurrent checkout stress checks.
 
-</td>
-<td width="50%" valign="top">
-
-### 🔹 Mercurion Commerce
-**Node.js · TypeScript · PostgreSQL · Prisma · OTel**
-
-Production-grade e-commerce backend, hexagonal architecture.
-
-- 🧩 Idempotent API layer preventing duplicate side effects
-- 🔐 JWT with refresh-token rotation/revocation + RBAC
-- 📦 Saga-pattern checkout, optimistic-locking inventory
-- 🔍 Multi-DB (Postgres/Mongo/Redis/RabbitMQ) + distributed tracing
-
-🔗 *[Repo link here]*
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔹 WorkForce — Workforce Management SaaS
-**Next.js · React · TypeScript · PostgreSQL (Neon)**
-
-Multi-tenant SaaS for scheduling and leave management.
-
-- 👥 Full RBAC (Admin, Manager, Employee), tenant isolation
-- 📅 Shift-conflict detection, automated approval workflows
-- ⚡ **Sub-200ms p99** via indexed queries + serverless architecture
-
-🔗 **[Live Demo](https://workforce-management-saas.vercel.app/)** · **[GitHub](https://github.com/prasant-0n/workforce-management-saas)**
+[Explore Repository →](https://github.com/prasant-0n/JewelCore-ERP)
 
 </td>
 <td width="50%" valign="top">
 
-### 🔹 Event-Driven Background Processing
-**Node.js · Redis · BullMQ · MongoDB**
+### [OpsEngine](https://github.com/prasant-0n/opsengine)
+*Multi-Tenant Operations SaaS & Zero-Cost Cloud DevOps Mesh*
 
-Async job-processing system with retry logic.
+[![CI](https://github.com/prasant-0n/opsengine/actions/workflows/ci.yml/badge.svg)](https://github.com/prasant-0n/opsengine/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/prasant-0n/opsengine/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/prasant-0n/opsengine/actions/workflows/codeql-analysis.yml)
 
-- 📉 **40% reduction** in main request latency
-- 🔁 Exponential-backoff retries via BullMQ + Redis
-- 🧵 Compute-heavy work offloaded to background workers
+**Stack:** `TypeScript` · `Next.js 16` · `Prisma ORM` · `Neon Postgres` · `Cloudflare R2` · `Stripe`
 
-🔗 *[Repo link here]*
+* Built tenant-isolated backend services enforcing server-authoritative **ReBAC** (`TENANT > TEAM > REPORTING_TREE > SELF`), Segregation of Duties, and **RFC 6238 TOTP 2FA**.
+* Implemented **`BigInt` cent integer arithmetic** alongside idempotent **Stripe & Razorpay webhooks** with anti-SSRF outbound delivery queues.
+* Configured **Neon Postgres** dual-URL pooling (`PgBouncer` + direct DDL), **Cloudflare R2** presigned uploads, AES-256-CBC encrypted nightly `pg_dump` backups, **509/509 Vitest specs** (`45` suites), and **CodeQL / Gitleaks** CI gates.
+
+[Explore Repository →](https://github.com/prasant-0n/opsengine)
 
 </td>
 </tr>
@@ -195,60 +87,31 @@ Async job-processing system with retry logic.
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=35&animation=fadeIn&color=gradient"/>
-</p>
+## Core Technical Stack
 
-## 🛠️ Additional Practice Projects
-
-*Smaller backend builds for practicing specific patterns — not production systems.*
-
-| Project | Stack | Highlights |
-|---|---|---|
-| ERP/CRM-style Backend | Node.js, Express, MongoDB, JWT, RBAC | Multi-role access control, indexed reporting schemas |
-| Social Feed Backend | Node.js, Express, MongoDB, JWT | High-write-optimized schemas, feed pagination |
+| Area | Technologies & Patterns |
+|---|---|
+| **Languages & Frameworks** | Node.js, TypeScript, JavaScript (ES6+), NestJS, Express.js, Next.js |
+| **Databases, ORMs & Storage** | PostgreSQL (`SELECT FOR UPDATE`, transactions, indexing), TypeORM, Prisma ORM, Redis, Neon Postgres, AWS S3, Cloudflare R2 |
+| **APIs, Queues & Security** | REST APIs, OpenAPI 3, BullMQ (backoff retries & DLQ), RBAC, ReBAC, JWT, Argon2id, WebCrypto, Zod, Stripe & Razorpay Webhooks |
+| **Infrastructure & Testing** | Docker, Nginx, GitHub Actions CI/CD, CodeQL, Gitleaks, Vitest, Playwright, Linux, Git |
 
 ---
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=35&animation=fadeIn&color=gradient"/>
-</p>
+## Certifications
 
-## 🎓 Certifications
-
-<table>
-<tr><td><b>HackerRank</b></td><td>
-<a href="https://www.hackerrank.com/certificates/iframe/1af8c96db8fc">REST API (Intermediate)</a> ·
-<a href="https://www.hackerrank.com/certificates/iframe/af44bbac93d2">SQL (Advanced)</a> ·
-<a href="https://www.hackerrank.com/certificates/iframe/a5b9efa93352">JavaScript (Intermediate)</a>
-</td></tr>
-<tr><td><b>FreeCodeCamp</b></td><td>
-<a href="https://freecodecamp.org/certification/fcca6aac593-4c6c-49af-a8d6-37e7fd4c6a06/javascript-algorithms-and-data-structures">JavaScript Algorithms & Data Structures</a>
-</td></tr>
-<tr><td><b>Cisco Networking Academy</b></td><td>
-<a href="https://www.credly.com/badges/fe2daba9-b247-4ba4-9983-275b18725af3/linked_in_profile">JavaScript Essentials 1 & 2</a>
-</td></tr>
-<tr><td><b>Intellipaat</b></td><td>
-<a href="https://intellipaat.com/academy/certificate-link/?Yz0xNjU1JnU9Mjk1MjI0JmV4dD0x">DevOps Fundamentals</a> (Git, CI/CD, Docker)
-</td></tr>
-</table>
-
-> Note: HackerRank's "Software Engineer Intern" badge is a skill-assessment certification, not a work internship.
+| Issuer | Verified Credentials |
+|---|---|
+| **HackerRank** | [REST API (Intermediate)](https://www.hackerrank.com/certificates/1AF8C96DB8FC) · [SQL (Advanced)](https://www.hackerrank.com/certificates/AF44BBAC93D2) · [JavaScript (Intermediate)](https://www.hackerrank.com/certificates/A5B9EFA93352) |
+| **freeCodeCamp** | [JavaScript Algorithms & Data Structures](https://freecodecamp.org/certification/fcca6aac593-4c6c-49af-a8d6-37e7fd4c6a06/javascript-algorithms-and-data-structures) |
+| **Cisco Networking Academy** | [JavaScript Essentials 1](https://www.credly.com/badges/fe2daba9-b247-4ba4-9983-275b18725af3/public_url) |
+| **Intellipaat** | [DevOps Course Certification](https://intellipaat.com/academy/certificate-link/?Yz0xNjU1JnU9Mjk1MjI0JmV4dD0x) |
 
 ---
 
-## 🧠 How I Work
-
-> Production-quality code over tutorial-grade demos · Performance claims backed by load tests, not assumptions · Clean, modular architecture over clever shortcuts · Security and correctness first, optimization second
-
-<!-- ===================== FOOTER ===================== -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12&section=footer"/>
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/prasant-0n"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:prasantasahoo.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/prasant-0n"><img src="https://img.shields.io/badge/GitHub-prasant--0n-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
+<div align="center">
+  <strong>Open to Backend Engineering roles (Node.js / TypeScript / PostgreSQL)</strong><br/>
+  <a href="mailto:sahooprasanta.dev@gmail.com">sahooprasanta.dev@gmail.com</a> &nbsp;•&nbsp;
+  <a href="https://github.com/prasant-0n">github.com/prasant-0n</a> &nbsp;•&nbsp;
+  <a href="https://dev.to/prasant0n">dev.to/prasant0n</a>
+</div>
