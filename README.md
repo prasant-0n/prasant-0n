@@ -72,7 +72,7 @@ Backend developer with **3+ years of experience** designing modular REST APIs, A
 [![CI](https://github.com/prasant-0n/opsengine/actions/workflows/ci.yml/badge.svg)](https://github.com/prasant-0n/opsengine/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/prasant-0n/opsengine/actions/workflows/codeql-analysis.yml/badge.svg)](https://github.com/prasant-0n/opsengine/actions/workflows/codeql-analysis.yml)
 
-**Stack:** `TypeScript` · `Next.js 16` · `Prisma ORM` · `Neon Postgres` · `Cloudflare R2` · `Stripe`
+**Stack:** `TypeScript` · `React 19` · `Next.js 16` · `Prisma ORM` · `Neon Postgres` · `Cloudflare R2` · `Stripe`
 
 * Built tenant-isolated backend services enforcing server-authoritative **ReBAC** (`TENANT > TEAM > REPORTING_TREE > SELF`), Segregation of Duties, and **RFC 6238 TOTP 2FA**.
 * Implemented **`BigInt` cent integer arithmetic** alongside idempotent **Stripe & Razorpay webhooks** with anti-SSRF outbound delivery queues.
@@ -90,10 +90,10 @@ Backend developer with **3+ years of experience** designing modular REST APIs, A
 
 | Area | Technologies & Patterns |
 |---|---|
-| **Languages & Frameworks** | Node.js, TypeScript, JavaScript (ES6+), NestJS, Express.js, Next.js |
-| **Databases, ORMs & Storage** | PostgreSQL (`SELECT FOR UPDATE`, transactions, indexing), TypeORM, Prisma ORM, Redis, Neon Postgres, AWS S3, Cloudflare R2 |
-| **APIs, Queues & Security** | REST APIs, OpenAPI 3, BullMQ (backoff retries & DLQ), RBAC, ReBAC, JWT, Argon2id, WebCrypto, Zod, Stripe & Razorpay Webhooks |
-| **Infrastructure & Testing** | Docker, Nginx, GitHub Actions CI/CD, CodeQL, Gitleaks, Vitest, Playwright, Linux, Git |
+| **Languages & Frameworks** | Node.js, TypeScript, JavaScript (ES6+), NestJS, Express.js, Next.js, React |
+| **Databases, ORMs & Storage** | PostgreSQL (`SELECT FOR UPDATE`, transactions, indexing), SQL, TypeORM, Prisma ORM, Redis, Neon Postgres, AWS S3, Cloudflare R2 |
+| **APIs, Queues & Security** | REST APIs, OpenAPI 3, System Architecture, BullMQ (backoff retries & DLQ), RBAC, ReBAC, JWT, Argon2id, WebCrypto, Zod, Stripe & Razorpay Webhooks |
+| **Infrastructure & Testing** | Docker, Nginx, GitHub Actions CI/CD, CodeQL, Gitleaks, Vitest, Playwright, Linux, Git, Agile |
 
 ---
 
