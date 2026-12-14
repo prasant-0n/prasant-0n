@@ -7,8 +7,8 @@
 Bengaluru, India &nbsp;•&nbsp; 3+ Years Experience &nbsp;•&nbsp; 15 Days Notice
 
 <p>
-  <a href="mailto:sahooprasanta.dev@gmail.com">
-    <img src="https://img.shields.io/badge/sahooprasanta.dev%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  <a href="mailto:prasanta3267@gmail.com">
+    <img src="https://img.shields.io/badge/prasanta3267%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/prasant-0n">
     <img src="https://img.shields.io/badge/github.com%2Fprasant--0n-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
@@ -110,7 +110,7 @@ Backend developer with **3+ years of experience** designing modular REST APIs, A
 
 <div align="center">
   <strong>Open to Backend Engineering roles (Node.js / TypeScript / PostgreSQL)</strong><br/>
-  <a href="mailto:sahooprasanta.dev@gmail.com">sahooprasanta.dev@gmail.com</a> &nbsp;•&nbsp;
+  <a href="mailto:prasanta3267@gmail.com">prasanta3267@gmail.com</a> &nbsp;•&nbsp;
   <a href="https://github.com/prasant-0n">github.com/prasant-0n</a> &nbsp;•&nbsp;
   <a href="https://dev.to/prasant0n">dev.to/prasant0n</a>
 </div>
