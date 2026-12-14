@@ -90,7 +90,7 @@ Backend developer with **3+ years of experience** designing modular REST APIs, A
 
 | Area | Technologies & Patterns |
 |---|---|
-| **Languages & Frameworks** | Node.js, TypeScript, JavaScript (ES6+), NestJS, Express.js, Next.js, React |
+| **Languages & Frameworks** | Node.js, TypeScript, JavaScript (ES6+), NestJS, Express.js, Next.js, React, Tailwind CSS, HTML5, CSS3 |
 | **Databases, ORMs & Storage** | PostgreSQL (`SELECT FOR UPDATE`, transactions, indexing), SQL, TypeORM, Prisma ORM, Redis, Neon Postgres, AWS S3, Cloudflare R2 |
 | **APIs, Queues & Security** | REST APIs, OpenAPI 3, System Architecture, BullMQ (backoff retries & DLQ), RBAC, ReBAC, JWT, Argon2id, WebCrypto, Zod, Stripe & Razorpay Webhooks |
 | **Infrastructure & Testing** | Docker, Nginx, GitHub Actions CI/CD, CodeQL, Gitleaks, Vitest, Playwright, Linux, Git, Agile |
